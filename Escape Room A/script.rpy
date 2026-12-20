@@ -1,5 +1,4 @@
 ﻿#characters, images, sound effects and variables
-
 define y = Character("[player_name]")
 define g = Character("Ghost")
 define r = Character("Receptionist")
@@ -52,10 +51,8 @@ init python:
     import os
     import time
 
-    CONNECTION_FILE = os.path.join(
-    os.path.expanduser("~"),
-    "Downloads",
-    "connection.json"
+    CONNECTION_FILE = os.path.abspath(
+        os.path.join(config.basedir, "..", "connection.json")
     )
     renpy.log("Connection file: {}".format(CONNECTION_FILE))
 
