@@ -1,0 +1,12 @@
+{
+	"bad_ending_reached": false,
+	"bad_route_active": false,
+	"carpet_checked": false,
+	"goodbye_reached": false,
+	"magnet_unlocked": false,
+	"old_room": false,
+	"point_and_click": false,
+	"scissors_unlocked": false,
+	"visual_novel": false,
+	"window_checked": false
+}
