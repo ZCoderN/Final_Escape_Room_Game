@@ -1,9 +1,6 @@
 extends Node
 
-var PROJECT_DIR := ProjectSettings.globalize_path("res://")
-var CONNECTION_FILE: String = (
-	PROJECT_DIR.path_join("../connection.json").simplify_path()
-)
+var CONNECTION_FILE := ProjectSettings.globalize_path("res://../connection.json")
 
 var connection_dot: Label
 var connection_data := {
