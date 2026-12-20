@@ -1,0 +1,39 @@
+[gd_scene load_steps=4 format=3 uid="uid://dl43kv4rmgqus"]
+
+[ext_resource type="Script" uid="uid://plchxyot5dm1" path="res://scene_6.gd" id="1_gdff2"]
+
+[sub_resource type="Theme" id="Theme_b20sp"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_gdff2"]
+font_size = 64
+outline_size = 6
+outline_color = Color(0.5132329, 0.5132329, 0.5132329, 1)
+shadow_size = 8
+shadow_color = Color(1, 1, 1, 0.5176471)
+shadow_offset = Vector2(2.89, 2.645)
+
+[node name="Scene6" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_gdff2")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 0
+offset_right = 1280.0
+offset_bottom = 720.0
+color = Color(0.71755445, 0, 0.19877383, 1)
+
+[node name="EndingText" type="Label" parent="."]
+layout_mode = 0
+offset_right = 1280.0
+offset_bottom = 720.0
+theme = SubResource("Theme_b20sp")
+theme_override_colors/font_shadow_color = Color(1, 1, 1, 0.5921569)
+theme_override_colors/font_outline_color = Color(0.8862616, 0.88626146, 0.8862615, 1)
+text = "YOU ESCAPED!"
+label_settings = SubResource("LabelSettings_gdff2")
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2

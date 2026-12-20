@@ -1,0 +1,274 @@
+[gd_scene load_steps=33 format=3 uid="uid://cnvcinkd0hu8l"]
+
+[ext_resource type="Script" uid="uid://cukicymkda71q" path="res://scene_1.gd" id="1_0qqw6"]
+[ext_resource type="Script" uid="uid://qein2avownwf" path="res://carpet_area.gd" id="2_0qqw6"]
+[ext_resource type="Texture2D" uid="uid://bi5qh2n7l1nlu" path="res://assets/roooom.png" id="2_jl8ns"]
+[ext_resource type="Texture2D" uid="uid://cj4s85myab5kf" path="res://assets/carpet.png" id="3_0qqw6"]
+[ext_resource type="Texture2D" uid="uid://bt7npkbyvnefh" path="res://assets/sofa.png" id="4_8tpa3"]
+[ext_resource type="Texture2D" uid="uid://bwsjak1lna76v" path="res://assets/board.png" id="5_bsdb2"]
+[ext_resource type="Texture2D" uid="uid://b2g42kc61s70l" path="res://assets/cushions.png" id="6_6b535"]
+[ext_resource type="Texture2D" uid="uid://dbawudros0ybl" path="res://assets/table.png" id="7_mycjd"]
+[ext_resource type="Texture2D" uid="uid://gal1r7relygu" path="res://assets/umbrellastand.png" id="8_08sw5"]
+[ext_resource type="Texture2D" uid="uid://csfo6alu0xnjl" path="res://assets/wardrobe.png" id="9_yd35n"]
+[ext_resource type="Texture2D" uid="uid://b0xa8brxrvemx" path="res://assets/window.png" id="10_pawjx"]
+[ext_resource type="Script" uid="uid://b2wlaow2t6g6i" path="res://window_area.gd" id="11_8tpa3"]
+[ext_resource type="Texture2D" uid="uid://rnxm4d5r4mjq" path="res://assets/photos.png" id="11_vd85a"]
+[ext_resource type="Script" uid="uid://buyjgwr6yxk5k" path="res://dialogue_box.gd" id="12_jl8ns"]
+[ext_resource type="Texture2D" uid="uid://20a6dj7l1nea" path="res://assets/hiddenmarker.png" id="15_mycjd"]
+[ext_resource type="Texture2D" uid="uid://dm7bd7gj0ex6b" path="res://assets/uncoveredcarpet.png" id="16_08sw5"]
+[ext_resource type="Texture2D" uid="uid://b1eyr6dk5o48f" path="res://assets/carpetscene02.png" id="17_vayau"]
+[ext_resource type="Texture2D" uid="uid://ep7tihb5rwrj" path="res://assets/marker.png" id="17_yd35n"]
+[ext_resource type="Texture2D" uid="uid://d32x1v1to3rmw" path="res://assets/carpetscene03.png" id="18_6taab"]
+[ext_resource type="PackedScene" uid="uid://b5dvwl61nlee8" path="res://inventory/inventory.tscn" id="18_08sw5"]
+[ext_resource type="Texture2D" uid="uid://but7pfqvjtquv" path="res://assets/carpetscene04.png" id="19_7q8k4"]
+[ext_resource type="Texture2D" uid="uid://d8fgn2g2x3ty" path="res://assets/carpetscene01.png" id="19_yd35n"]
+[ext_resource type="Texture2D" uid="uid://cbxud3bqxpndc" path="res://assets/windowscene01.png" id="20_6taab"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2fno3"]
+size = Vector2(615, 66)
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_jl8ns"]
+radius = 99.0
+height = 198.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0qqw6"]
+size = Vector2(309, 198)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_8tpa3"]
+radius = 42.0119
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bsdb2"]
+size = Vector2(154.5, 96.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6b535"]
+size = Vector2(70, 171.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mycjd"]
+size = Vector2(160, 499.5)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_yd35n"]
+radius = 31.016125
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yd35n"]
+size = Vector2(182.5, 93.5)
+
+[node name="Scene1" type="Node2D"]
+script = ExtResource("1_0qqw6")
+
+[node name="Roooom" type="Sprite2D" parent="."]
+position = Vector2(640, 360)
+texture = ExtResource("2_jl8ns")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(640, 360)
+
+[node name="Carpet_area" type="Area2D" parent="."]
+script = ExtResource("2_0qqw6")
+
+[node name="Carpet" type="Sprite2D" parent="Carpet_area"]
+position = Vector2(641, 360)
+texture = ExtResource("3_0qqw6")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Carpet_area"]
+visible = false
+position = Vector2(632, 688)
+shape = SubResource("RectangleShape2D_2fno3")
+
+[node name="Sofa_area" type="Area2D" parent="."]
+
+[node name="Sofa" type="Sprite2D" parent="Sofa_area"]
+position = Vector2(641, 360)
+texture = ExtResource("4_8tpa3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Sofa_area"]
+visible = false
+position = Vector2(414, 523)
+shape = SubResource("CapsuleShape2D_jl8ns")
+
+[node name="Board_area" type="Area2D" parent="."]
+
+[node name="Board" type="Sprite2D" parent="Board_area"]
+position = Vector2(640, 360)
+texture = ExtResource("5_bsdb2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Board_area"]
+visible = false
+position = Vector2(674.5, 297)
+shape = SubResource("RectangleShape2D_0qqw6")
+
+[node name="Cushions_area" type="Area2D" parent="."]
+
+[node name="Cushions" type="Sprite2D" parent="Cushions_area"]
+position = Vector2(640, 360)
+texture = ExtResource("6_6b535")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cushions_area"]
+visible = false
+position = Vector2(313, 521)
+shape = SubResource("CircleShape2D_8tpa3")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Cushions_area"]
+visible = false
+position = Vector2(509, 525)
+shape = SubResource("CircleShape2D_8tpa3")
+
+[node name="Table_area" type="Area2D" parent="."]
+
+[node name="Table" type="Sprite2D" parent="Table_area"]
+position = Vector2(639, 360)
+texture = ExtResource("7_mycjd")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Table_area"]
+visible = false
+position = Vector2(1047.25, 516.75)
+shape = SubResource("RectangleShape2D_bsdb2")
+
+[node name="Umbrellastand_area" type="Area2D" parent="."]
+
+[node name="Umbrellastand" type="Sprite2D" parent="Umbrellastand_area"]
+position = Vector2(639, 359)
+texture = ExtResource("8_08sw5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Umbrellastand_area"]
+visible = false
+position = Vector2(1163, 633.75)
+shape = SubResource("RectangleShape2D_6b535")
+
+[node name="Wardrobe_area" type="Area2D" parent="."]
+
+[node name="Wardrobe" type="Sprite2D" parent="Wardrobe_area"]
+position = Vector2(642, 360)
+texture = ExtResource("9_yd35n")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Wardrobe_area"]
+visible = false
+position = Vector2(82, 462.25)
+shape = SubResource("RectangleShape2D_mycjd")
+
+[node name="Photos_area" type="Area2D" parent="."]
+
+[node name="Photos" type="Sprite2D" parent="Photos_area"]
+position = Vector2(640, 360)
+texture = ExtResource("11_vd85a")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Photos_area"]
+visible = false
+position = Vector2(934, 495)
+shape = SubResource("CircleShape2D_yd35n")
+
+[node name="DialogueBox" type="CanvasLayer" parent="."]
+script = ExtResource("12_jl8ns")
+
+[node name="DialoguePanel" type="Panel" parent="DialogueBox"]
+offset_left = 1018.0
+offset_top = 107.0
+offset_right = 1274.0
+offset_bottom = 286.0
+mouse_filter = 2
+
+[node name="DialogueText" type="Label" parent="DialogueBox/DialoguePanel"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="Hiddenmarker" type="Sprite2D" parent="."]
+position = Vector2(626, 365)
+texture = ExtResource("15_mycjd")
+
+[node name="Uncoveredcarpet" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(638, 360)
+texture = ExtResource("16_08sw5")
+
+[node name="Marker" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(629, 369)
+texture = ExtResource("17_yd35n")
+
+[node name="CutsceneLayer" type="CanvasLayer" parent="."]
+
+[node name="CloseUpCarpet" type="TextureRect" parent="CutsceneLayer"]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -640.0
+offset_top = -362.0
+offset_right = 641.0
+offset_bottom = 365.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("19_yd35n")
+stretch_mode = 6
+
+[node name="Image2" type="TextureRect" parent="CutsceneLayer/CloseUpCarpet"]
+visible = false
+layout_mode = 0
+offset_right = 1282.0
+offset_bottom = 730.0
+texture = ExtResource("17_vayau")
+stretch_mode = 6
+
+[node name="Image3" type="TextureRect" parent="CutsceneLayer/CloseUpCarpet"]
+visible = false
+layout_mode = 0
+offset_right = 1282.0
+offset_bottom = 731.0
+texture = ExtResource("18_6taab")
+stretch_mode = 6
+
+[node name="Image4" type="TextureRect" parent="CutsceneLayer/CloseUpCarpet"]
+visible = false
+layout_mode = 0
+offset_right = 1279.0
+offset_bottom = 731.0
+texture = ExtResource("19_7q8k4")
+stretch_mode = 6
+
+[node name="CarpetContinueButton" type="Button" parent="CutsceneLayer/CloseUpCarpet"]
+layout_mode = 0
+offset_left = 143.0
+offset_top = 627.0
+offset_right = 234.0
+offset_bottom = 658.0
+text = "CONTINUE"
+
+[node name="WindowCutScene" type="CanvasLayer" parent="."]
+
+[node name="CloseUpWindow" type="TextureRect" parent="WindowCutScene"]
+visible = false
+offset_right = 1282.0
+offset_bottom = 719.0
+texture = ExtResource("20_6taab")
+stretch_mode = 6
+
+[node name="WindowContinueButton" type="Button" parent="WindowCutScene/CloseUpWindow"]
+layout_mode = 0
+offset_left = 204.0
+offset_top = 568.0
+offset_right = 212.0
+offset_bottom = 576.0
+text = "CONTINUE"
+
+[node name="Window_area" type="Area2D" parent="."]
+script = ExtResource("11_8tpa3")
+
+[node name="Window" type="Sprite2D" parent="Window_area"]
+position = Vector2(640, 360)
+texture = ExtResource("10_pawjx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Window_area"]
+position = Vector2(334.75, 184.25)
+shape = SubResource("RectangleShape2D_yd35n")
+
+[node name="Inventory" parent="." instance=ExtResource("18_08sw5")]
+offset = Vector2(955, 0)
+transform = Transform2D(1, 0, 0, 1, 955, 0)
+
+[connection signal="input_event" from="Carpet_area" to="." method="_on_carpet_area_input_event"]
+[connection signal="pressed" from="CutsceneLayer/CloseUpCarpet/CarpetContinueButton" to="." method="_on_continue_button_pressed"]
+[connection signal="pressed" from="WindowCutScene/CloseUpWindow/WindowContinueButton" to="." method="_on_window_continue_button_pressed"]
+[connection signal="input_event" from="Window_area" to="." method="_on_window_area_input_event"]

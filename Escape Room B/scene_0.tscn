@@ -1,0 +1,46 @@
+[gd_scene load_steps=5 format=3 uid="uid://b2yrw3es0sw4v"]
+
+[ext_resource type="Script" uid="uid://c7orkeguwiiui" path="res://scene_0.gd" id="1_mdjal"]
+
+[sub_resource type="SystemFont" id="SystemFont_bbwan"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_kcabi"]
+font = SubResource("SystemFont_bbwan")
+font_size = 49
+
+[sub_resource type="LabelSettings" id="LabelSettings_35xll"]
+font_size = 18
+shadow_size = 8
+shadow_color = Color(1, 1, 1, 0.13333334)
+shadow_offset = Vector2(1.2, 1)
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_mdjal")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 0
+offset_right = 1280.0
+offset_bottom = 720.0
+color = Color(0, 0, 0, 1)
+
+[node name="Title" type="Label" parent="."]
+layout_mode = 0
+offset_left = 367.0
+offset_top = 212.0
+offset_right = 924.0
+offset_bottom = 280.0
+text = "TGOS - ESCAPE ROOM B"
+label_settings = SubResource("LabelSettings_kcabi")
+
+[node name="ClickToContinue" type="Label" parent="."]
+layout_mode = 0
+offset_left = 515.0
+offset_top = 393.0
+offset_right = 770.0
+offset_bottom = 419.0
+text = "CLICK ANY KEY TO CONTINUE"
+label_settings = SubResource("LabelSettings_35xll")

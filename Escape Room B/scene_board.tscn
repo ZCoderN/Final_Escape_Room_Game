@@ -1,0 +1,155 @@
+[gd_scene load_steps=19 format=3 uid="uid://c2b8thb4gqyw6"]
+
+[ext_resource type="Texture2D" uid="uid://c1qq3wkpvb810" path="res://assets/boardbackground.png" id="1_rqwkw"]
+[ext_resource type="Script" uid="uid://bru3j418tepoi" path="res://scene_board.gd" id="1_slxc4"]
+[ext_resource type="Texture2D" uid="uid://daiei1fdyt0xs" path="res://assets/clue01.png" id="2_slxc4"]
+[ext_resource type="Texture2D" uid="uid://fuq66amrw16i" path="res://assets/clue02.png" id="3_yuyg7"]
+[ext_resource type="Texture2D" uid="uid://byb6stsnkdey1" path="res://assets/clue03.png" id="4_jvmmc"]
+[ext_resource type="Texture2D" uid="uid://cgf6p5bc22meq" path="res://assets/clue04.png" id="5_phbpq"]
+[ext_resource type="Texture2D" uid="uid://df3b2ym26p3bl" path="res://assets/clue05.png" id="6_88gsr"]
+[ext_resource type="Texture2D" uid="uid://cpiqvm5wnmk2c" path="res://assets/clue06.png" id="7_k8xq5"]
+[ext_resource type="Texture2D" uid="uid://dmdsvm352wmak" path="res://assets/clue07.png" id="8_2urha"]
+[ext_resource type="Texture2D" uid="uid://dqfi5knvkr3ps" path="res://assets/cluesolved01.png" id="10_jvmmc"]
+[ext_resource type="PackedScene" uid="uid://b5dvwl61nlee8" path="res://inventory/inventory.tscn" id="10_yuyg7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2t88k"]
+size = Vector2(90, 124)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2p8l0"]
+size = Vector2(121, 75)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_p3lo6"]
+size = Vector2(99, 129)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ox4of"]
+size = Vector2(80, 110)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vr73d"]
+size = Vector2(154.5, 133.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5owj0"]
+size = Vector2(106, 125)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_30o66"]
+size = Vector2(71, 68)
+
+[node name="Scene_Board" type="Node2D"]
+script = ExtResource("1_slxc4")
+
+[node name="Background" type="Sprite2D" parent="."]
+position = Vector2(640, 360)
+texture = ExtResource("1_rqwkw")
+
+[node name="Clue1_Area" type="Area2D" parent="."]
+
+[node name="Clue1" type="Sprite2D" parent="Clue1_Area"]
+visible = false
+position = Vector2(476, 244)
+texture = ExtResource("2_slxc4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Clue1_Area"]
+position = Vector2(475, 253)
+shape = SubResource("RectangleShape2D_2t88k")
+
+[node name="Clue2_Area" type="Area2D" parent="."]
+
+[node name="Clue2" type="Sprite2D" parent="Clue2_Area"]
+visible = false
+position = Vector2(675, 266)
+texture = ExtResource("3_yuyg7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Clue2_Area"]
+position = Vector2(676, 265)
+shape = SubResource("RectangleShape2D_2p8l0")
+
+[node name="Clue3_Area" type="Area2D" parent="."]
+
+[node name="Clue3" type="Sprite2D" parent="Clue3_Area"]
+visible = false
+position = Vector2(851, 249)
+texture = ExtResource("4_jvmmc")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Clue3_Area"]
+position = Vector2(846.5, 246)
+shape = SubResource("RectangleShape2D_p3lo6")
+
+[node name="Clue4_Area" type="Area2D" parent="."]
+
+[node name="Clue4" type="Sprite2D" parent="Clue4_Area"]
+visible = false
+position = Vector2(359, 514)
+texture = ExtResource("5_phbpq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Clue4_Area"]
+position = Vector2(365, 509)
+shape = SubResource("RectangleShape2D_ox4of")
+
+[node name="Clue5_Area" type="Area2D" parent="."]
+
+[node name="Clue5" type="Sprite2D" parent="Clue5_Area"]
+visible = false
+position = Vector2(821, 451)
+texture = ExtResource("6_88gsr")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Clue5_Area"]
+position = Vector2(811, 443.25)
+shape = SubResource("RectangleShape2D_vr73d")
+
+[node name="Clue6_Area" type="Area2D" parent="."]
+
+[node name="Clue6" type="Sprite2D" parent="Clue6_Area"]
+visible = false
+position = Vector2(597, 401)
+texture = ExtResource("7_k8xq5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Clue6_Area"]
+position = Vector2(597, 403.5)
+shape = SubResource("RectangleShape2D_5owj0")
+
+[node name="Clue7_Area" type="Area2D" parent="."]
+
+[node name="Clue7" type="Sprite2D" parent="Clue7_Area"]
+visible = false
+position = Vector2(399, 362)
+texture = ExtResource("8_2urha")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Clue7_Area"]
+position = Vector2(402.5, 363)
+shape = SubResource("RectangleShape2D_30o66")
+
+[node name="Clue7_Minigame" type="CanvasLayer" parent="."]
+
+[node name="DarkOverlay" type="ColorRect" parent="Clue7_Minigame"]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0.20392157)
+
+[node name="CloseUpPaper" type="TextureRect" parent="Clue7_Minigame"]
+offset_left = 572.0
+offset_top = 285.0
+offset_right = 642.0
+offset_bottom = 357.0
+texture = ExtResource("8_2urha")
+
+[node name="ScratchedPaper" type="TextureRect" parent="Clue7_Minigame"]
+visible = false
+offset_left = 574.0
+offset_top = 286.0
+offset_right = 644.0
+offset_bottom = 358.0
+texture = ExtResource("10_jvmmc")
+
+[node name="Marker" type="TextureRect" parent="Clue7_Minigame"]
+visible = false
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+
+[node name="Inventory" parent="." instance=ExtResource("10_yuyg7")]
+offset = Vector2(955, 615)
+transform = Transform2D(1, 0, 0, 1, 955, 615)
